@@ -126,7 +126,6 @@
     { id: 178, title: 'Braveheart', type: 'movie', imdbId: 'tt0112573', tmdbId: 197, year: 1995, rating: '8.1', quality: 'HD', desc: 'Scottish warrior William Wallace leads a rebellion against England.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/or1gBugydmjToAEq7OZY0owwFk.jpg' },
     { id: 179, title: 'Casablanca', type: 'movie', imdbId: 'tt0034583', tmdbId: 289, year: 1942, rating: '8.5', quality: 'HD', desc: 'A cynical American helps a former lover escape Casablanca.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg' },
     { id: 180, title: 'Psycho', type: 'movie', imdbId: 'tt0054215', tmdbId: 539, year: 1960, rating: '8.5', quality: 'HD', desc: 'A woman on the run checks into a motel with a dark secret.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg' },
-
     { id: 181, title: 'Crash Landing on You', type: 'series', imdbId: 'tt10850932', tmdbId: 94796, year: 2019, rating: '8.7', quality: '4K', desc: 'A South Korean heiress accidentally paraglides into North Korea and meets a captain.', langs: ['Korean', 'English'], poster: 'https://image.tmdb.org/t/p/w500/fgBNLPr6mC8pxuR79ENAJY4nBmj.jpg' },
 { id: 182, title: 'Goblin', type: 'series', imdbId: 'tt5994364', tmdbId: 67915, year: 2016, rating: '8.6', quality: '4K', desc: 'A goblin seeks a bride to break his centuries-old curse.', langs: ['Korean', 'English'], poster: 'https://image.tmdb.org/t/p/w500/sPkxHNw5BFvuCFGWw825TS7n6X3.jpg' },
     { id: 183, title: 'Itaweon Class', type: 'series', imdbId: 'tt11239552', tmdbId: 96162, year: 2020, rating: '8.2', quality: '4K', desc: 'An ex-con and his team open a bar in Itaweon seeking revenge.', langs: ['Korean', 'English'], poster: 'https://image.tmdb.org/t/p/w500/qg7q0piY0fTt2enlIRHwKKRwNjS.jpg' },
@@ -146,7 +145,6 @@
     { id: 197, title: 'Hotel del Luna', type: 'series', imdbId: 'tt10220588', tmdbId: 90447, year: 2019, rating: '8.2', quality: '4K', desc: 'A hotel manager runs a mystical hotel for ghosts in Seoul.', langs: ['Korean', 'English'], poster: 'https://image.tmdb.org/t/p/w500/8bizZsXoAsOTbhyFKfBogC8mgG2.jpg' },
     { id: 198, title: 'Signal', type: 'series', imdbId: 'tt5332206', tmdbId: 64840, year: 2016, rating: '8.6', quality: '4K', desc: 'A walkie-talkie connects a detective from the past and a profiler in the present.', langs: ['Korean', 'English'], poster: 'https://image.tmdb.org/t/p/w500/uIskxIo84jexPhnrzm1TpsUCI9w.jpg' },
     { id: 199, title: 'Our Beloved Summer', type: 'series', imdbId: 'tt15026724', tmdbId: 135897, year: 2021, rating: '8.1', quality: '4K', desc: 'Exes reunite years after their high school documentary went viral.', langs: ['Korean', 'English'], poster: 'https://image.tmdb.org/t/p/w500/bA15g6OLmhQ2HkURRaCztA2jwqI.jpg' },
-
     { id: 200, title: 'Don\'t Look Up', type: 'movie', imdbId: 'tt11286314', tmdbId: 646380, year: 2021, rating: '7.2', quality: '4K', desc: 'Two astronomers try to warn humanity about an approaching comet.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg' },
     { id: 201, title: 'Bird Box', type: 'movie', imdbId: 'tt2737304', tmdbId: 405774, year: 2018, rating: '6.6', quality: '4K', desc: 'A woman must blindfold herself to survive entities that drive people to suicide.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/rGfGfgL2pEPCfhIvqHXieXFn7gp.jpg' },
     { id: 202, title: 'Red Notice', type: 'movie', imdbId: 'tt7991608', tmdbId: 512195, year: 2021, rating: '6.3', quality: '4K', desc: 'An FBI agent chases two criminals in a global art heist.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/lAXONuqg41NwUMuzMiFvicDET9Y.jpg' },
@@ -187,7 +185,6 @@
     { id: 237, title: 'iZombie', type: 'series', imdbId: 'tt3501584', tmdbId: 60625, year: 2015, rating: '7.8', quality: '4K', desc: 'A medical student turned zombie solves crimes by eating the brains of the dead.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg' },
     { id: 238, title: 'Santa Clarita Diet', type: 'series', imdbId: 'tt5580540', tmdbId: 69372, year: 2017, rating: '7.8', quality: '4K', desc: 'A real estate agent turns into a zombie and develops a craving for human flesh.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/r63ogKm0AFoTHbNCQYYz9jjiDE2.jpg' },
     { id: 239, title: 'Daybreak', type: 'series', imdbId: 'tt8755220', tmdbId: 83478, year: 2019, rating: '6.6', quality: 'HD', desc: 'A teenage outcast searches for his lost love in a post-apocalyptic wasteland full of zombie-like creatures.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/AbnOGmAe7harXNwRAz7XywpHr8F.jpg' },
-
     { id: 240, title: 'Dangal', type: 'movie', category: 'bollywood', imdbId: 'tt5074352', tmdbId: 360814, year: 2016, rating: '8.4', quality: '4K', desc: 'A wrestler trains his daughters to become world-class athletes in this true story.', langs: ['Hindi'], poster: 'https://image.tmdb.org/t/p/w500/jLiA1WW3kL1K9lYfYmVj57RD74N.jpg' },
     { id: 241, title: '3 Idiots', type: 'movie', category: 'bollywood', imdbId: 'tt1187043', tmdbId: 20453, year: 2009, rating: '8.4', quality: '4K', desc: 'Two friends retrace their journey to find their long-lost college friend.', langs: ['Hindi'], poster: 'https://image.tmdb.org/t/p/w500/66A9MqXOyVFCssoloscw79z8Tew.jpg' },
     { id: 242, title: 'PK', type: 'movie', category: 'bollywood', imdbId: 'tt2338151', tmdbId: 297222, year: 2014, rating: '8.1', quality: '4K', desc: 'An alien stranded on Earth challenges blind faith and religious dogma.', langs: ['Hindi'], poster: 'https://image.tmdb.org/t/p/w500/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg' },
@@ -198,9 +195,7 @@
     { id: 247, title: 'Jawan', type: 'movie', category: 'bollywood', imdbId: 'tt15354916', tmdbId: 872906, year: 2023, rating: '7.9', quality: '4K', desc: 'A man driven by a promise takes on a corrupt system to fix societal wrongs.', langs: ['Hindi'], poster: 'https://image.tmdb.org/t/p/w500/mGiw8zAmHQwKBXDG1n7mQpT5kK1.jpg' },
     { id: 248, title: 'Animal', type: 'movie', category: 'bollywood', imdbId: 'tt13751694', tmdbId: 781732, year: 2023, rating: '7.7', quality: '4K', desc: 'A troubled son returns home and unleashes violence against those who threaten his family.', langs: ['Hindi'], poster: 'https://image.tmdb.org/t/p/w500/hr9rjR3J0xBBKmlJ4n3gHId9ccx.jpg' },
     { id: 249, title: 'Dhurandhar', type: 'movie', category: 'bollywood', imdbId: 'tt33014583', tmdbId: 1291608, year: 2025, rating: '6.5', quality: '4K', desc: 'A fearless spy navigates a web of deception and danger in this action thriller.', langs: ['Hindi'], poster: 'https://image.tmdb.org/t/p/w500/snBOuXDdhmTvlzMUvP9Em3Pp1u1.jpg' },
-
     { id: 250, title: 'Kingsman: The Secret Service', type: 'movie', imdbId: 'tt2802144', tmdbId: 207703, year: 2014, rating: '7.7', quality: '4K', desc: 'A street kid becomes a gentleman spy and joins a secret agency to stop a global threat.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/r6q9wZK5a2K51KFj4LWVID6Ja1r.jpg' },
-
     { id: 252, title: 'Mission: Impossible', type: 'movie', imdbId: 'tt0117060', tmdbId: 954, year: 1996, rating: '7.0', quality: '4K', desc: 'When Ethan Hunt discovers a mole in the CIA, he becomes the prime suspect and must clear his name.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg' },
     { id: 253, title: 'Mission: Impossible II', type: 'movie', imdbId: 'tt0120755', tmdbId: 955, year: 2000, rating: '6.1', quality: '4K', desc: 'Agent Ethan Hunt races across Australia and Spain to stop a rogue IMF agent from releasing a deadly virus.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/hfnrual76gPeNFduhD4xzHWpfTw.jpg' },
     { id: 254, title: 'Mission: Impossible III', type: 'movie', imdbId: 'tt0346094', tmdbId: 956, year: 2006, rating: '6.8', quality: '4K', desc: 'Retired from active duty, Ethan Hunt faces his toughest foe yet: an arms dealer named Owen Davian.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/vKGYCpmQyV9uHybWDzXuII8Los5.jpg' },
@@ -209,7 +204,6 @@
     { id: 257, title: 'Mission: Impossible - Fallout', type: 'movie', imdbId: 'tt6320628', tmdbId: 353081, year: 2018, rating: '7.5', quality: '4K', desc: 'When an IMF mission ends badly, the world faces dire consequences. Hunt must prevent a global catastrophe.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg' },
     { id: 258, title: 'Mission: Impossible - Dead Reckoning Part One', type: 'movie', imdbId: 'tt9603212', tmdbId: 575264, year: 2023, rating: '7.5', quality: '4K', desc: 'Ethan Hunt and his IMF team embark on their most dangerous mission: tracking down a terrifying new weapon.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm.jpg' },
     { id: 259, title: 'Mission: Impossible - The Final Reckoning', type: 'movie', imdbId: 'tt13977942', tmdbId: 575265, year: 2025, rating: '7.2', quality: '4K', desc: 'Hunt and team continue their search for the Entity, an AI that has infiltrated intelligence networks globally.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/z53D72EAOxGRqdr7KXXWp9dJiDe.jpg' },
-
     { id: 260, title: 'The Fast and the Furious', type: 'movie', imdbId: 'tt0232500', tmdbId: 9799, year: 2001, rating: '7.0', quality: '4K', desc: 'Undercover cop Brian O\'Conner infiltrates a street racing crew suspected of hijacking trucks.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/gqY0ITBgT7A82poL9jv851qdnIb.jpg' },
     { id: 261, title: '2 Fast 2 Furious', type: 'movie', imdbId: 'tt0322259', tmdbId: 584, year: 2003, rating: '6.5', quality: '4K', desc: 'Brian O\'Conner teams up with ex-con Roman Pearce to transport dirty money for a shady dealer.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/6nDZExrDKIXvSAghsFKVFRVJuSf.jpg' },
     { id: 262, title: 'The Fast and the Furious: Tokyo Drift', type: 'movie', imdbId: 'tt0463985', tmdbId: 9615, year: 2006, rating: '6.5', quality: '4K', desc: 'Sean Boswell heads to Tokyo and gets caught up in the underground world of drift racing.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/46xqGOwHbh2TH2avWSw3SMXph4E.jpg' },
@@ -224,7 +218,6 @@
     { id: 278, title: 'The Fantastic Four: First Steps', type: 'movie', imdbId: 'tt10676052', tmdbId: 617126, year: 2025, rating: '6.9', quality: '4K', desc: 'Marvel\'s First Family must protect Earth from the cosmic threat of Galactus and the Silver Surfer.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg' },
     { id: 279, title: 'Mission: Impossible — The Final Reckoning', type: 'movie', imdbId: 'tt9603208', tmdbId: 575265, year: 2025, rating: '7.2', quality: '4K', desc: 'Ethan Hunt leads his team on their most dangerous mission yet to eliminate a rogue AI threat.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/iKPsC9EFUafRP9SrUznI61getVP.jpg' },
     { id: 280, title: 'How to Train Your Dragon', type: 'movie', imdbId: 'tt26743210', tmdbId: 1087192, year: 2025, rating: '7.9', quality: '4K', desc: 'On the rugged isle of Berk, Hiccup stands apart when he befriends Toothless, a feared Night Fury dragon.', langs: ['Hindi', 'English'], poster: 'https://image.tmdb.org/t/p/w500/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg' },
-
     { id: 281, title: 'Spider-Man: Brand New Day', type: 'movie', imdbId: 'tt22084616', tmdbId: 969681, year: 2026, rating: '7.9', quality: '4K', desc: 'Fighting crime full-time as Spider-Man in a world that doesn\'t remember him, Peter Parker faces a shocking new threat.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/iPOn6DinuVyLY17YM9mKuPofV08.jpg' },
     { id: 282, title: 'The Odyssey', type: 'movie', imdbId: 'tt33764258', tmdbId: 1368337, year: 2026, rating: '8.0', quality: '4K', desc: 'Odysseus embarks on a long and perilous journey home following the Trojan War.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg' },
     { id: 283, title: 'Avatar Aang: The Last Airbender', type: 'movie', imdbId: 'tt18259538', tmdbId: 980431, year: 2026, rating: '9.3', quality: '4K', desc: 'Avatar Aang learns of an ancient power that could save his culture from extinction.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg' },
@@ -238,7 +231,6 @@
     { id: 291, title: 'Obsession', type: 'movie', imdbId: 'tt37287335', tmdbId: 1339713, year: 2026, rating: '8.2', quality: '4K', desc: 'A hopeless romantic discovers some desires come at a dark, sinister price.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg' },
     { id: 292, title: 'Colony', type: 'movie', imdbId: 'tt34385135', tmdbId: 1375646, year: 2026, rating: '8.1', quality: '4K', desc: 'A professor fights to survive when a mutating virus is released during a biotech conference.', langs: ['Korean', 'English'], poster: 'https://image.tmdb.org/t/p/w500/tN799oUR0f1gUKDYdMNrDaY7I51.jpg' },
     { id: 293, title: 'The Debt Collector', type: 'movie', imdbId: 'tt39749953', tmdbId: 1630409, year: 2026, rating: '7.7', quality: '4K', desc: 'An ex-debt collector returns to the underworld to protect victims of a violent organization.', langs: ['Thai', 'English'], poster: 'https://image.tmdb.org/t/p/w500/qADBUb5ybrkRVGZEFF8Z4RuOwys.jpg' },
-
     { id: 301, title: 'Daredevil: Born Again', type: 'series', imdbId: 'tt18923754', tmdbId: 202555, year: 2025, rating: '8.2', quality: '4K', desc: 'Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while Wilson Fisk pursues his own agenda.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg' },
     { id: 302, title: 'Severance', type: 'series', imdbId: 'tt11280740', tmdbId: 95396, year: 2022, rating: '8.4', quality: '4K', desc: 'Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg' },
     { id: 303, title: 'The White Lotus', type: 'series', imdbId: 'tt13406094', tmdbId: 111803, year: 2021, rating: '7.6', quality: '4K', desc: 'Follow the exploits of various guests and employees at an exclusive tropical resort over the span of a week.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/gbSaK9v1CbcYH1ISgbM7XObD2dW.jpg' },
@@ -246,15 +238,20 @@
     { id: 305, title: 'Yellowjackets', type: 'series', imdbId: 'tt11041332', tmdbId: 117488, year: 2021, rating: '7.4', quality: '4K', desc: 'A survival epic, psychological horror story and coming-of-age drama telling the saga of a team of high school girls soccer players.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg' },
     { id: 306, title: 'Arcane', type: 'series', imdbId: 'tt11126994', tmdbId: 94605, year: 2021, rating: '8.8', quality: '4K', desc: 'Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/fqldf2t8ztc9aiwn3k6mlX3tvRT.jpg' },
     { id: 307, title: 'Shogun', type: 'series', imdbId: 'tt2788316', tmdbId: 126308, year: 2024, rating: '8.4', quality: '4K', desc: 'In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg' },
-    { id: 308, title: 'Fallout', type: 'series', imdbId: 'tt12637874', tmdbId: 106379, year: 2024, rating: '8.1', quality: '4K', desc: '200 years after the apocalypse, the gentle denizens of luxury underground bunkers are forced to return to the irradiated hellscape their ancestors left behind.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg' }
+    { id: 308, title: 'Fallout', type: 'series', imdbId: 'tt12637874', tmdbId: 106379, year: 2024, rating: '8.1', quality: '4K', desc: '200 years after the apocalypse, the gentle denizens of luxury underground bunkers are forced to return to the irradiated hellscape their ancestors left behind.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg' },
+    { id: 309, title: 'The Mentalist', type: 'series', imdbId: 'tt1196946', tmdbId: 5920, year: 2008, rating: '8.2', quality: '4K', desc: 'Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation to solve serious crimes with the California Bureau of Investigation.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/acYXu4KaDj1NIkMgObnhe4C4a0T.jpg' },
+    { id: 310, title: 'FROM', type: 'series', imdbId: 'tt9813792', tmdbId: 124364, year: 2022, rating: '7.7', quality: '4K', desc: 'Unravel the mystery of a nightmarish town that traps all who enter and threatens them with terrifying creatures at night.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg' },
+    { id: 311, title: 'The Rookie', type: 'series', imdbId: 'tt7587890', tmdbId: 79744, year: 2018, rating: '8.0', quality: '4K', desc: 'Starting over isn\'t easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg' },
+    { id: 312, title: 'Backrooms', type: 'movie', imdbId: 'tt26657236', tmdbId: 1083381, year: 2026, rating: '6.7', quality: '4K', desc: 'A strange doorway appears in the basement of a furniture showroom.', langs: ['English'], poster: 'https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg' }
 ];
 
 const SOURCES = [
-    { name: 'Source 1', url: 'https://streamimdb.ru/embed/', idType: 'imdb', hasTypePrefix: true },
-    { name: 'Source 2', url: 'https://gemma416okl.com/play/', idType: 'imdb' },
-    { name: 'VidEasy', url: 'https://player.videasy.net/', idType: 'tmdb', hasTypePrefix: true },
-    { name: 'CineSrc', url: 'https://cinesrc.st/embed/', idType: 'tmdb', hasTypePrefix: true, usesPostMessage: true },
-    { name: 'Source 5', url: 'https://bingr.one/watch/', idType: 'tmdb', hasTypePrefix: false }
+    { id: 'streamimdb', name: 'Source 1', url: 'https://streamimdb.ru/embed/', idType: 'imdb' },
+    { id: 'vidsrc', name: 'Source 2', url: 'https://vidsrc.to/embed/', idType: 'imdb' },
+    { id: 'superembed', name: 'Source 3', url: 'https://multiembed.mov/', idType: 'tmdb', sandbox: 'allow-scripts allow-same-origin allow-forms allow-presentation' },
+    { id: 'cinesrc', name: 'Source 4', url: 'https://cinesrc.st/embed/', idType: 'tmdb' },
+    { id: 'vidrift', name: 'Source 5', url: 'https://embed.vidrift.net/embed/', idType: 'tmdb' },
+    { id: 'bingeapi', name: 'Source 6', url: 'https://bingeapi.st/embed/', idType: 'tmdb' }
 ];
 
 const ROW_CONFIG = [
@@ -300,6 +297,8 @@ var currentSeason = 1;
 var TMDB_API_KEY = '';
 var TMDB_IMG_BASE = 'https://image.tmdb.org/t/p/w500';
 var tmdbCache = {};
+var vidsrcEpsCache = {};
+var vidsrcEpsPending = {};
 var currentFilter = 'all';
 var currentItem = null;
 
@@ -361,6 +360,8 @@ const popBtn = document.getElementById('popBtn');
 const watchTitle = document.getElementById('watchTitle');
 const watchMetaTitle = document.getElementById('watchMetaTitle');
 const watchMetaInfo = document.getElementById('watchMetaInfo');
+const watchPoster = document.getElementById('watchPoster');
+const watchMetaDesc = document.getElementById('watchMetaDesc');
 const searchOverlay = document.getElementById('searchOverlay');
 const searchOpenBtn = document.getElementById('searchOpenBtn');
 const searchCloseBtn = document.getElementById('searchCloseBtn');
@@ -384,19 +385,21 @@ function buildHero() {
         div.className = 'hero-slide' + (i === 0 ? ' active' : '');
         div.innerHTML =
             '<div class="hero-slide-bg"><img src="' + slide.backdrop + '" alt="' + slide.title + '"></div>'
-            + '<div class="hero-gradient-left"></div>'
-            + '<div class="hero-gradient-bottom"></div>'
+            + '<div class="hero-scrim"></div>'
             + '<div class="hero-content">'
+            + '<div class="hero-eyebrow">'
             + '<span class="hero-tag">' + slide.tag + '</span>'
+            + '<span class="hero-quality">4K ULTRA HD</span>'
+            + '</div>'
             + '<h1 class="hero-title">' + slide.title + '</h1>'
             + '<div class="hero-meta">'
             + '<span class="hero-rating"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> ' + slide.rating + '</span>'
-            + '<span class="dot">&middot;</span>'
-            + '<span>' + slide.year + '</span>'
-            + '<span class="dot">&middot;</span>'
-            + '<span>' + slide.duration + '</span>'
-            + '<span class="dot">&middot;</span>'
-            + '<span>' + slide.genre + '</span>'
+            + '<span class="hero-meta-dot"></span>'
+            + '<span class="hero-meta-item">' + slide.year + '</span>'
+            + '<span class="hero-meta-dot"></span>'
+            + '<span class="hero-meta-item">' + slide.duration + '</span>'
+            + '<span class="hero-meta-dot"></span>'
+            + '<span class="hero-meta-item">' + slide.genre + '</span>'
             + '</div>'
             + '<p class="hero-desc">' + slide.desc + '</p>'
             + '<div class="hero-actions">'
@@ -541,15 +544,10 @@ function createCard(item) {
         + '<button class="hover-play-btn" onclick="event.stopPropagation();openWatch(' + item.id + ',\'' + item.type + '\')"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></button>'
         + '</div>'
         + '<div class="movie-hover-info">'
-        + '<div class="movie-hover-title">' + item.title + '</div>'
-        + '<div class="movie-hover-genre">' + item.type + '</div>'
-        + '<div class="movie-hover-rating">'
-        + '<svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>'
-        + '<span>' + item.rating + '</span>'
-        + '</div>'
         + '<div class="movie-hover-meta">'
         + '<span>' + item.year + '</span>'
-        + '<span class="quality-badge">' + item.quality + '</span>'
+        + '<span class="meta-dot"></span>'
+        + '<span>' + (item.type === 'series' ? 'Series' : 'Movie') + '</span>'
         + '</div>'
         + '<div class="movie-hover-desc">' + item.desc + '</div>'
         + '<div class="movie-hover-langs">' + langsHtml + '</div>'
@@ -560,11 +558,21 @@ function createCard(item) {
         '<div class="movie-poster">'
         + '<img src="' + item.poster + '" alt="' + item.title + '" loading="lazy" onerror="this.nextElementSibling.style.display=\'flex\';this.style.display=\'none\';">'
         + '<div class="fallback-poster" style="display:none;"><div class="poster-label">' + item.title + '</div></div>'
-        + '<div class="movie-hd-badge">HD</div>'
+        + '<span class="movie-quality-badge">' + (item.quality || 'HD') + '</span>'
         + hoverOverlay
         + '</div>';
 
+    var cardBody = document.createElement('div');
+    cardBody.className = 'movie-card-body';
+    cardBody.innerHTML =
+        '<div class="movie-card-title">' + item.title + '</div>'
+        + '<div class="movie-card-meta">'
+        + '<span class="movie-card-rating"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>' + item.rating + '</span>'
+        + '<span class="movie-card-year">' + item.year + ' · ' + (item.type === 'series' ? 'Series' : 'Movie') + '</span>'
+        + '</div>';
+
     card.appendChild(cardInner);
+    card.appendChild(cardBody);
     card.addEventListener('click', function() { openWatch(item.id, item.type); });
     return card;
 }
@@ -742,7 +750,7 @@ function renderSearchResults(query) {
     if (resultsEl) resultsEl.scrollTop = 0;
 
     if (matches.length === 0) {
-        searchResults.innerHTML = '<div class="no-results" style="grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--text-muted);"><p style="font-size:15px;">No results found</p><p style="font-size:12px;margin-top:4px;">Try a different search term</p></div>';
+        searchResults.innerHTML = '<div class="no-results"><p class="no-results-title">No results found</p><p class="no-results-sub">Try a different title, genre, or keyword.</p></div>';
         return;
     }
 
@@ -760,29 +768,25 @@ function buildEmbedUrl(item) {
         embedError.classList.remove('hidden');
         return '';
     }
-    if (source.name === 'CineSrc') {
+    if (source.id === 'cinesrc') {
         if (item.type === 'series') {
             return source.url + 'tv/' + id + '?s=' + currentSeason + '&e=' + currentEpisode;
         }
         return source.url + 'movie/' + id;
     }
-    if (source.name === 'Source 5') {
+    if (source.id === 'superembed') {
+        var seUrl = source.url + '?video_id=' + encodeURIComponent(id) + '&tmdb=1';
         if (item.type === 'series') {
-            return source.url + 'tv/' + id + '/' + currentSeason + '/' + currentEpisode;
+            seUrl += '&s=' + currentSeason + '&e=' + currentEpisode;
         }
-        return source.url + 'movie/' + id;
+        return seUrl;
     }
-    if (source.name === 'VidEasy') {
-        var qs = '?nextEpisode=true&autoplayNextEpisode=true&episodeSelector=true&overlay=true&color=8B5CF6';
-        if (item.type === 'series') {
-            return source.url + 'tv/' + id + '/1/1' + qs;
-        }
-        return source.url + 'movie/' + id + qs;
-    }
-    if (source.hasTypePrefix) {
-        return source.url + (item.type === 'series' ? 'tv/' : 'movie/') + id;
-    }
-    return source.url + id;
+    var embedUrl = item.type === 'series'
+        ? source.url + 'tv/' + id + '/' + currentSeason + '/' + currentEpisode
+        : source.url + 'movie/' + id;
+    if (source.id === 'vidrift') return embedUrl + '?brandColor=ff6b2c';
+    if (source.id === 'bingeapi') return embedUrl + '?color=ff6b2c';
+    return embedUrl;
 }
 
 function openWatch(id, type) {
@@ -800,10 +804,15 @@ function openWatch(id, type) {
     sourceBtn.textContent = SOURCES[currentSource].name;
     watchMetaTitle.textContent = item.title + (item.year ? ' (' + item.year + ')' : '');
     watchTitle.textContent = 'Now Playing - ' + item.title;
-    watchMetaInfo.innerHTML = (item.year ? '<span>' + item.year + '</span>' : '')
-        + (item.rating ? '<span>' + item.rating + '</span>' : '')
-        + (item.quality ? '<span style="background:var(--accent);color:var(--bg);padding:1px 6px;border-radius:2px;font-size:11px;font-weight:700;">' + item.quality + '</span>' : '')
-        + '<span style="background:var(--accent-dim);color:var(--accent);padding:1px 6px;border-radius:2px;font-size:11px;font-weight:700;">' + (item.type === 'movie' ? 'Movie' : 'Series') + '</span>';
+    if (watchPoster) {
+        watchPoster.innerHTML = item.poster ? '<img src="' + item.poster + '" alt="' + item.title + '">' : '';
+        watchPoster.classList.toggle('hidden', !item.poster);
+    }
+    if (watchMetaDesc) watchMetaDesc.textContent = item.desc || '';
+    watchMetaInfo.innerHTML = (item.year ? '<span class="meta-chip">' + item.year + '</span>' : '')
+        + (item.rating ? '<span class="meta-chip"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>' + item.rating + '</span>' : '')
+        + (item.quality ? '<span class="meta-chip meta-chip-quality">' + item.quality + '</span>' : '')
+        + '<span class="meta-chip meta-chip-type">' + (item.type === 'movie' ? 'Movie' : 'Series') + '</span>';
 
     homeView.classList.add('hidden');
     watchView.classList.remove('hidden');
@@ -815,10 +824,20 @@ function openWatch(id, type) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
+function applyPlayerPolicy() {
+    var source = SOURCES[currentSource];
+    if (source.sandbox) {
+        videoFrame.setAttribute('sandbox', source.sandbox);
+    } else {
+        videoFrame.removeAttribute('sandbox');
+    }
+}
+
 function loadPlayer() {
     if (!currentItem) return;
     var url = buildEmbedUrl(currentItem);
     if (!url) return;
+    applyPlayerPolicy();
     videoFrame.src = url;
     embedLoader.classList.remove('hidden');
     embedError.classList.add('hidden');
@@ -834,37 +853,141 @@ function goHome() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
+function getVidsrcEps(item) {
+    if (!item || !item.imdbId) return Promise.resolve(null);
+    var imdbId = item.imdbId;
+    if (vidsrcEpsCache[imdbId]) return Promise.resolve(vidsrcEpsCache[imdbId]);
+    if (vidsrcEpsPending[imdbId]) return vidsrcEpsPending[imdbId];
+    var url = 'https://data.vidsrc.sh/api.php?type=tv&imdb=' + encodeURIComponent(imdbId);
+    var req = fetch(url, { credentials: 'omit' })
+        .then(function(resp) { return resp.json(); })
+        .then(function(data) {
+            var eps = data && data.data && data.data.eps;
+            delete vidsrcEpsPending[imdbId];
+            if (eps && typeof eps === 'object' && Object.keys(eps).length) {
+                vidsrcEpsCache[imdbId] = eps;
+                return eps;
+            }
+            return null;
+        })
+        .catch(function() {
+            delete vidsrcEpsPending[imdbId];
+            return null;
+        });
+    vidsrcEpsPending[imdbId] = req;
+    return req;
+}
+
+function getEpsSeasons(eps) {
+    if (!eps) return [];
+    return Object.keys(eps).map(Number).filter(function(n) { return !isNaN(n); }).sort(function(a, b) { return a - b; });
+}
+
+function getEpsForSeason(eps, season) {
+    if (!eps) return [];
+    var arr = eps[String(season)] || eps[season] || [];
+    return arr.map(Number).filter(function(n) { return !isNaN(n); }).sort(function(a, b) { return a - b; });
+}
+
+function applyEpsBounds(eps) {
+    var seasons = getEpsSeasons(eps);
+    if (!seasons.length) return;
+    if (seasons.indexOf(currentSeason) === -1) {
+        currentSeason = seasons[0];
+        currentEpisode = 1;
+    }
+    var epsList = getEpsForSeason(eps, currentSeason);
+    if (!epsList.length) {
+        currentEpisode = 1;
+    } else if (epsList.indexOf(currentEpisode) === -1) {
+        currentEpisode = epsList[0];
+    }
+}
+
 function renderEpisodes() {
     var container = document.getElementById('episodeList');
     if (!container) return;
     container.innerHTML = '';
-    for (var i = 1; i <= 24; i++) {
+    var eps = currentItem ? vidsrcEpsCache[currentItem.imdbId] : null;
+    var list = getEpsForSeason(eps, currentSeason);
+    list.forEach(function(ep) {
         var btn = document.createElement('button');
-        btn.className = 'episode-btn' + (i === currentEpisode ? ' active' : '');
-        btn.textContent = i;
-        btn.dataset.episode = i;
-        btn.addEventListener('click', function() { selectEpisode(parseInt(this.dataset.episode)); });
+        btn.className = 'episode-btn' + (ep === currentEpisode ? ' active' : '');
+        btn.textContent = ep;
+        btn.dataset.episode = ep;
+        btn.addEventListener('click', function() { selectEpisode(parseInt(this.dataset.episode, 10)); });
         container.appendChild(btn);
-    }
+    });
 }
 
 function selectEpisode(num) {
     currentEpisode = num;
     renderEpisodes();
-    var source = SOURCES[currentSource];
     if (currentItem) {
-        if (source.usesPostMessage) {
-            embedLoader.classList.remove('hidden');
-            embedError.classList.add('hidden');
-            loadPlayer();
-        }
+        embedLoader.classList.remove('hidden');
+        embedError.classList.add('hidden');
+        loadPlayer();
+    }
+}
+
+function renderSeasonSelector() {
+    var select = document.getElementById('seasonSelect');
+    if (!select) return;
+    var eps = currentItem ? vidsrcEpsCache[currentItem.imdbId] : null;
+    var seasons = getEpsSeasons(eps);
+    select.innerHTML = '';
+    seasons.forEach(function(s) {
+        var opt = document.createElement('option');
+        opt.value = s;
+        opt.textContent = 'Season ' + s;
+        select.appendChild(opt);
+    });
+    select.value = String(currentSeason);
+}
+
+function setEpisodesLoading(loading) {
+    var list = document.getElementById('episodeList');
+    var picker = document.querySelector('.season-picker');
+    if (picker) picker.classList.toggle('hidden', loading);
+    if (loading && list) {
+        list.innerHTML = '<span class="episode-loading">Loading episodes...</span>';
     }
 }
 
 function updateEpisodeVisibility() {
     var el = document.getElementById('episodeSelector');
     if (!el) return;
-    el.classList.add('hidden');
+    var show = currentItem && currentItem.type === 'series';
+    if (!show) {
+        el.classList.add('hidden');
+        return;
+    }
+    el.classList.remove('hidden');
+    var item = currentItem;
+    var cached = vidsrcEpsCache[item.imdbId];
+    if (cached) {
+        applyEpsBounds(cached);
+        renderSeasonSelector();
+        renderEpisodes();
+        return;
+    }
+    setEpisodesLoading(true);
+    getVidsrcEps(item).then(function(eps) {
+        if (!currentItem || currentItem.imdbId !== item.imdbId) return;
+        if (!eps) {
+            el.classList.add('hidden');
+            return;
+        }
+        setEpisodesLoading(false);
+        var prevSeason = currentSeason;
+        var prevEpisode = currentEpisode;
+        applyEpsBounds(eps);
+        renderSeasonSelector();
+        renderEpisodes();
+        if (prevSeason !== currentSeason || prevEpisode !== currentEpisode) {
+            loadPlayer();
+        }
+    });
 }
 
 function handleFilter(filter) {
@@ -934,14 +1057,27 @@ sourceBtn.addEventListener('click', function() {
     sourceBtn.textContent = SOURCES[currentSource].name;
     if (currentItem) {
         updateEpisodeVisibility();
-        var url = buildEmbedUrl(currentItem);
-        if (!url) return;
-        embedLoader.classList.remove('hidden');
         embedError.textContent = '';
         embedError.classList.add('hidden');
-        videoFrame.src = url;
+        loadPlayer();
     }
 });
+
+var seasonSelect = document.getElementById('seasonSelect');
+if (seasonSelect) {
+    seasonSelect.addEventListener('change', function() {
+        currentSeason = parseInt(this.value, 10) || 1;
+        var eps = currentItem ? vidsrcEpsCache[currentItem.imdbId] : null;
+        var list = getEpsForSeason(eps, currentSeason);
+        currentEpisode = list.length ? list[0] : 1;
+        renderEpisodes();
+        if (currentItem) {
+            embedLoader.classList.remove('hidden');
+            embedError.classList.add('hidden');
+            loadPlayer();
+        }
+    });
+}
 
 document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
@@ -1073,6 +1209,8 @@ window.addEventListener('message', function(e) {
             currentSeason = data.season;
             currentEpisode = data.episode;
             if (currentItem) {
+                renderSeasonSelector();
+                renderEpisodes();
                 loadPlayer();
             }
         }
@@ -1089,8 +1227,7 @@ function formatTime(s) {
 }
 
 function sendCinesrcCommand(command, args) {
-    var source = SOURCES[currentSource];
-    if (!source.usesPostMessage) return;
+    if (SOURCES[currentSource].id !== 'cinesrc') return;
     if (!videoFrame.contentWindow) return;
     videoFrame.contentWindow.postMessage({
         type: 'cinesrc:command',
@@ -1098,6 +1235,19 @@ function sendCinesrcCommand(command, args) {
         args: args || []
     }, 'https://cinesrc.st');
 }
+
+/* ===== VIDRIFT POSTMESSAGE LISTENER ===== */
+window.addEventListener('message', function(e) {
+    if (e.origin !== 'https://embed.vidrift.net') return;
+    var data = e.data;
+    if (!data || typeof data !== 'object' || data.type !== 'vidrift:episode') return;
+    if (!currentItem || SOURCES[currentSource].id !== 'vidrift') return;
+    if (!data.season || !data.episode) return;
+    currentSeason = parseInt(data.season, 10) || 1;
+    currentEpisode = parseInt(data.episode, 10) || 1;
+    renderSeasonSelector();
+    renderEpisodes();
+});
 
 /* ===== INIT ===== */
 buildHero();
